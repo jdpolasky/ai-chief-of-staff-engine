@@ -2,7 +2,7 @@
 
 [![regress](https://github.com/jdpolasky/ai-chief-of-staff-engine/actions/workflows/regress.yml/badge.svg)](https://github.com/jdpolasky/ai-chief-of-staff-engine/actions/workflows/regress.yml)
 
-*Last verified September 2026. Eight staged releases, v0.1.0 through v0.8.0, each with notes on the Releases page.*
+*Last verified December 2026. Eight staged releases, v0.1.0 through v0.8.0, each with notes on the Releases page.*
 
 A working, tested memory engine for an AI chief of staff: a fact store with full write history that your AI assistant reads at the start of every session and writes to as it learns who you are, what you're working on, and how you want to be helped.
 
